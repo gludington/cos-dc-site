@@ -1,0 +1,33 @@
+---
+{
+  "foundryUuid": "JournalEntry.EMvwGbTdaMek7qTj.JournalEntryPage.QeiRiLvN9TVQxmkx",
+  "world": "curse-of-strahd",
+  "journalUuid": "JournalEntry.EMvwGbTdaMek7qTj",
+  "journalTitle": "Act I - Scenes & Locations",
+  "journalSlug": "pcs-act-i/act-i-scenes-locations",
+  "root": "PCs - Act I",
+  "title": "A Fire is List at the Tser Pool",
+  "slug": "a-fire-is-list-at-the-tser-pool",
+  "author": {
+    "userId": null,
+    "name": "Gamemaster",
+    "image": null,
+    "isGM": false,
+    "bio": ""
+  },
+  "authorSlug": "gamemaster",
+  "tags": [
+    "ACT 1",
+    "Scenes & Locations"
+  ],
+  "frontImage": "",
+  "postOrder": "manual",
+  "sortIndex": 1450000,
+  "homepage": "none",
+  "publishedAt": 1795833812703,
+  "updatedAt": 1795833812703,
+  "unpublished": false
+}
+---
+
+<img src="/assets/8cbe5efb92f0628a12b7516a1b10084753fb249ae3bf568a838d867872fbb975.webp" alt="">
