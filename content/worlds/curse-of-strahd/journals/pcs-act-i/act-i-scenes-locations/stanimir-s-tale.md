@@ -10,12 +10,12 @@
   "slug": "stanimir-s-tale",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 200000,
   "homepage": "none",
-  "publishedAt": 1795833770876,
-  "updatedAt": 1795833770876,
+  "publishedAt": 1796101918959,
+  "updatedAt": 1796101918959,
   "unpublished": false
 }
 ---

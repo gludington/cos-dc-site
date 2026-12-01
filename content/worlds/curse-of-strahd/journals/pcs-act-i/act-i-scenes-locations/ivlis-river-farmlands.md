@@ -10,12 +10,12 @@
   "slug": "ivlis-river-farmlands",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 400000,
   "homepage": "none",
-  "publishedAt": 1795833775704,
-  "updatedAt": 1795833775704,
+  "publishedAt": 1796101920168,
+  "updatedAt": 1796101920168,
   "unpublished": false
 }
 ---

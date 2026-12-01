@@ -10,12 +10,12 @@
   "slug": "church-village-of-barovia",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 1100000,
   "homepage": "none",
-  "publishedAt": 1795833810694,
-  "updatedAt": 1795833810694,
+  "publishedAt": 1796101930193,
+  "updatedAt": 1796101930193,
   "unpublished": false
 }
 ---

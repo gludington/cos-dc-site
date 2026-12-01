@@ -10,12 +10,12 @@
   "slug": "ivlis-river-bridge-sunny-day",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 1400000,
   "homepage": "none",
-  "publishedAt": 1795833812136,
-  "updatedAt": 1795833812136,
+  "publishedAt": 1796101932474,
+  "updatedAt": 1796101932474,
   "unpublished": false
 }
 ---

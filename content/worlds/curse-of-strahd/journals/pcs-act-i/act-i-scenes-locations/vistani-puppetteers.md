@@ -10,12 +10,12 @@
   "slug": "vistani-puppetteers",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 1700000,
   "homepage": "none",
-  "publishedAt": 1795833813691,
-  "updatedAt": 1795833813691,
+  "publishedAt": 1796101934679,
+  "updatedAt": 1796101934679,
   "unpublished": false
 }
 ---

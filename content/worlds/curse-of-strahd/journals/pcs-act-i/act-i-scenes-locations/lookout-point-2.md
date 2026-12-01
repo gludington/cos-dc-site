@@ -10,12 +10,12 @@
   "slug": "lookout-point-2",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 700000,
   "homepage": "none",
-  "publishedAt": 1795833806147,
-  "updatedAt": 1795833806147,
+  "publishedAt": 1796101924553,
+  "updatedAt": 1796101924553,
   "unpublished": false
 }
 ---

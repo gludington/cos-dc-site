@@ -10,12 +10,12 @@
   "slug": "ravens-roost",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 500000,
   "homepage": "none",
-  "publishedAt": 1795833803257,
-  "updatedAt": 1795833803257,
+  "publishedAt": 1796101920660,
+  "updatedAt": 1796101920660,
   "unpublished": false
 }
 ---

@@ -10,12 +10,12 @@
   "slug": "the-black-carriage",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 2000000,
   "homepage": "none",
-  "publishedAt": 1795833815440,
-  "updatedAt": 1795833815440,
+  "publishedAt": 1796101937009,
+  "updatedAt": 1796101937009,
   "unpublished": false
 }
 ---

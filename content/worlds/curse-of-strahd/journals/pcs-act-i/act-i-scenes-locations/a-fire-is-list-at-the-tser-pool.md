@@ -10,12 +10,12 @@
   "slug": "a-fire-is-list-at-the-tser-pool",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 1450000,
   "homepage": "none",
-  "publishedAt": 1795833812703,
-  "updatedAt": 1795833812703,
+  "publishedAt": 1796101933461,
+  "updatedAt": 1796101933461,
   "unpublished": false
 }
 ---

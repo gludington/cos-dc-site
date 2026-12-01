@@ -10,12 +10,12 @@
   "slug": "entrance-to-the-village",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 800000,
   "homepage": "none",
-  "publishedAt": 1795833809996,
-  "updatedAt": 1795833809996,
+  "publishedAt": 1796101926566,
+  "updatedAt": 1796101926566,
   "unpublished": false
 }
 ---

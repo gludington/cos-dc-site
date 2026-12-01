@@ -10,12 +10,12 @@
   "slug": "tser-falls",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 1900000,
   "homepage": "none",
-  "publishedAt": 1795833814921,
-  "updatedAt": 1795833814921,
+  "publishedAt": 1796101935876,
+  "updatedAt": 1796101935876,
   "unpublished": false
 }
 ---

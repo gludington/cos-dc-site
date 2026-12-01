@@ -10,12 +10,12 @@
   "slug": "village-of-barovia-center",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 1000000,
   "homepage": "none",
-  "publishedAt": 1795833804145,
-  "updatedAt": 1795833804145,
+  "publishedAt": 1796101929442,
+  "updatedAt": 1796101929442,
   "unpublished": false
 }
 ---

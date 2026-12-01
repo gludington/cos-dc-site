@@ -10,12 +10,12 @@
   "slug": "maxburg",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 100000,
   "homepage": "none",
-  "publishedAt": 1795833750164,
-  "updatedAt": 1795833750164,
+  "publishedAt": 1796101918194,
+  "updatedAt": 1796101918194,
   "unpublished": false
 }
 ---

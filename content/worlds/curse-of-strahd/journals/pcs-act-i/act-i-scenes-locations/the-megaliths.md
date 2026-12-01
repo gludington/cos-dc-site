@@ -10,12 +10,12 @@
   "slug": "the-megaliths",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 2300000,
   "homepage": "none",
-  "publishedAt": 1795834252024,
-  "updatedAt": 1795834252024,
+  "publishedAt": 1796101938759,
+  "updatedAt": 1796101938759,
   "unpublished": false
 }
 ---

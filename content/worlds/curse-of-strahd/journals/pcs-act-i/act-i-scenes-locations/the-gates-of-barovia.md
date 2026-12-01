@@ -10,12 +10,12 @@
   "slug": "the-gates-of-barovia",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 300000,
   "homepage": "none",
-  "publishedAt": 1795833771873,
-  "updatedAt": 1795833771873,
+  "publishedAt": 1796101919507,
+  "updatedAt": 1796101919507,
   "unpublished": false
 }
 ---

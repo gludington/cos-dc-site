@@ -10,12 +10,12 @@
   "slug": "the-western-gate",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 2100000,
   "homepage": "none",
-  "publishedAt": 1795833816812,
-  "updatedAt": 1795833816812,
+  "publishedAt": 1796101937746,
+  "updatedAt": 1796101937746,
   "unpublished": false
 }
 ---

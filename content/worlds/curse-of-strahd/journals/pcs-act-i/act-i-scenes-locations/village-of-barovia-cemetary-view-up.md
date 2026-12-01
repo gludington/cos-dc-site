@@ -10,12 +10,12 @@
   "slug": "village-of-barovia-cemetary-view-up",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 1200000,
   "homepage": "none",
-  "publishedAt": 1795833811253,
-  "updatedAt": 1795833811253,
+  "publishedAt": 1796101931051,
+  "updatedAt": 1796101931051,
   "unpublished": false
 }
 ---

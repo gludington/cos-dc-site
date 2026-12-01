@@ -10,12 +10,12 @@
   "slug": "foggy-morning-view-from-the-barovian-burgomaster-s",
   "author": {
     "userId": null,
-    "name": "Gamemaster",
+    "name": "Game Master",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "gamemaster",
+  "authorSlug": "game-master",
   "tags": [
     "ACT 1",
     "Scenes & Locations"
@@ -24,8 +24,8 @@
   "postOrder": "manual",
   "sortIndex": 1300000,
   "homepage": "none",
-  "publishedAt": 1795833811714,
-  "updatedAt": 1795833811714,
+  "publishedAt": 1796101931767,
+  "updatedAt": 1796101931767,
   "unpublished": false
 }
 ---
