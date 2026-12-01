@@ -1,0 +1,30 @@
+---
+{
+  "foundryUuid": "JournalEntry.Xt5elyFroeT4zHLV.JournalEntryPage.aa8ypHM8kqjT8ubn",
+  "world": "curse-of-strahd",
+  "journalUuid": "JournalEntry.Xt5elyFroeT4zHLV",
+  "journalTitle": "Act I - Things & Handouts",
+  "journalSlug": "pcs-act-i/act-i-things-handouts",
+  "root": "PCs - Act I",
+  "title": "Gertruda's Doll",
+  "slug": "gertruda-s-doll",
+  "author": {
+    "userId": null,
+    "name": "Game Master",
+    "image": null,
+    "isGM": false,
+    "bio": ""
+  },
+  "authorSlug": "game-master",
+  "tags": [],
+  "frontImage": "",
+  "postOrder": "manual",
+  "sortIndex": 400000,
+  "homepage": "none",
+  "publishedAt": 1796101402145,
+  "updatedAt": 1796101402145,
+  "unpublished": false
+}
+---
+
+<figure><img src="/assets/04469cb65459b64d269e7e427ba3818a8113651f669c0dcde573bbabb51bb6b2.jpg" alt="Gertruda's Doll"><figcaption>Gertruda's Doll</figcaption></figure>
