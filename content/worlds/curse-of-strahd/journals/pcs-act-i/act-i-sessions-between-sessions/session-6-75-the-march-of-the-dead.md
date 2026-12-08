@@ -10,12 +10,12 @@
   "slug": "session-6-75-the-march-of-the-dead",
   "author": {
     "userId": null,
-    "name": "Game Master",
+    "name": "Gamemaster",
     "image": null,
-    "isGM": true,
+    "isGM": false,
     "bio": ""
   },
-  "authorSlug": "game-master",
+  "authorSlug": "gamemaster",
   "tags": [],
   "frontImage": "",
   "postOrder": "manual",

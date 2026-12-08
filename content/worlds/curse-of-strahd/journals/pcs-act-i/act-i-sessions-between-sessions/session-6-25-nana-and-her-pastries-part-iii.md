@@ -10,12 +10,12 @@
   "slug": "session-6-25-nana-and-her-pastries-part-iii",
   "author": {
     "userId": null,
-    "name": "Game Master",
+    "name": "Gamemaster",
     "image": null,
-    "isGM": true,
+    "isGM": false,
     "bio": ""
   },
-  "authorSlug": "game-master",
+  "authorSlug": "gamemaster",
   "tags": [],
   "frontImage": "",
   "postOrder": "manual",

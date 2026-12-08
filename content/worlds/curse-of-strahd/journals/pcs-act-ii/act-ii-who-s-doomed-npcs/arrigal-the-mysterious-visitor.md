@@ -10,12 +10,12 @@
   "slug": "arrigal-the-mysterious-visitor",
   "author": {
     "userId": null,
-    "name": "Game Master",
+    "name": "Gamemaster",
     "image": null,
     "isGM": false,
     "bio": ""
   },
-  "authorSlug": "game-master",
+  "authorSlug": "gamemaster",
   "tags": [],
   "frontImage": "",
   "postOrder": "manual",
