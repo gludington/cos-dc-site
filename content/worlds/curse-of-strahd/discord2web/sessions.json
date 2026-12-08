@@ -1,0 +1,809 @@
+{
+  "source": {
+    "channelId": "1386522727862767629",
+    "messageIds": [
+      "1386843864211652718",
+      "1478849493117177999"
+    ]
+  },
+  "sessions": [
+    {
+      "date": "2025-07-06",
+      "number": 0,
+      "name": null,
+      "nameHtml": null,
+      "subtitle": null,
+      "note": "Ind. Day Weekend",
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1397209791956385974",
+        "Discord.campaign-summaries.1402764408152658053",
+        "Discord.campaign-summaries.1402797452871860255"
+      ]
+    },
+    {
+      "date": "2025-07-20",
+      "number": 1,
+      "name": "Minor Consequences",
+      "nameHtml": "Minor Consequences",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1397209791956385974",
+        "Discord.campaign-summaries.1402764408152658053",
+        "Discord.campaign-summaries.1402797452871860255"
+      ]
+    },
+    {
+      "date": "2025-08-10",
+      "number": 2,
+      "name": "Welcome to Barovia",
+      "nameHtml": "Welcome to Barovia",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1404532734650486804",
+        "Discord.campaign-summaries.1404543503459160135"
+      ]
+    },
+    {
+      "date": "2025-08-17",
+      "number": 3,
+      "name": "Lessons Learned",
+      "nameHtml": "Lessons Learned",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1407880056277176410",
+        "Discord.campaign-summaries.1407932682687746080",
+        "Discord.campaign-summaries.1419685569524535429"
+      ]
+    },
+    {
+      "date": "2025-09-07",
+      "number": 4,
+      "name": "The Village of Barovia",
+      "nameHtml": "The Village of Barovia",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1416433313773650041",
+        "Discord.campaign-summaries.1419685569524535429",
+        "Discord.campaign-summaries.1425661522268393583"
+      ]
+    },
+    {
+      "date": "2025-09-21",
+      "number": 5,
+      "name": "Sins of the Father",
+      "nameHtml": "Sins of the Father",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1419685569524535429",
+        "Discord.campaign-summaries.1421271052843225178",
+        "Discord.campaign-summaries.1425661522268393583"
+      ]
+    },
+    {
+      "date": "2025-09-28",
+      "number": 6,
+      "name": "The Funeral of Kolyan Indirovich",
+      "nameHtml": "The Funeral of Kolyan Indirovich",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1422058707658866781",
+        "Discord.campaign-summaries.1423853688166023179",
+        "Discord.campaign-summaries.1425661522268393583",
+        "Discord.campaign-summaries.1427475978120331307"
+      ]
+    },
+    {
+      "date": "2025-10-12",
+      "number": 7,
+      "name": "Gives Me The Chills",
+      "nameHtml": "Gives Me The Chills",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1427475978120331307",
+        "Discord.campaign-summaries.1427664848791146608"
+      ]
+    },
+    {
+      "date": "2025-10-19",
+      "number": 8,
+      "name": "An Evening with the Vistani",
+      "nameHtml": "An Evening with the Vistani",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1432029071524761866",
+        "Discord.campaign-summaries.1435024104439939113"
+      ]
+    },
+    {
+      "date": "2025-10-26",
+      "number": 9,
+      "name": "A Monster in the West",
+      "nameHtml": "A Monster in the <s>East</s> West",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1432914313831645264",
+        "Discord.campaign-summaries.1434351253919371424",
+        "Discord.campaign-summaries.1435024104439939113"
+      ]
+    },
+    {
+      "date": "2025-11-02",
+      "number": 10,
+      "name": "A Dangerous Road",
+      "nameHtml": "A Dangerous Road",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1435024104439939113"
+      ]
+    },
+    {
+      "date": "2025-11-16",
+      "number": 11,
+      "name": "Old Bonegrinder",
+      "nameHtml": "Old Bonegrinder",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1442309874934485125",
+        "Discord.campaign-summaries.1443457121428439070",
+        "Discord.campaign-summaries.1445582734776074401"
+      ]
+    },
+    {
+      "date": "2025-11-30",
+      "number": 12,
+      "name": "Old Bonegrinder, Cont'd",
+      "nameHtml": "Old Bonegrinder, Cont'd",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1445582734776074401",
+        "Discord.campaign-summaries.1445588383836536984"
+      ]
+    },
+    {
+      "date": "2025-12-02",
+      "number": 13,
+      "name": "Wolves at the Gate",
+      "nameHtml": "Wolves at the Gate",
+      "subtitle": null,
+      "note": "Special Time",
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1446901414000595129",
+        "Discord.campaign-summaries.1447037279372578908"
+      ]
+    },
+    {
+      "date": "2025-12-07",
+      "number": 14,
+      "name": "F—in’ Vallaki",
+      "nameHtml": "F—in’ Vallaki",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1456460822170832896",
+        "Discord.campaign-summaries.1456526526949359864",
+        "Discord.campaign-summaries.1460308109846380738"
+      ]
+    },
+    {
+      "date": "2026-01-04",
+      "number": 15,
+      "name": "Night & Day at the Blue Water Inn",
+      "nameHtml": "Night &amp; Day at the Blue Water Inn",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1460308109846380738",
+        "Discord.campaign-summaries.1464407378903433370"
+      ]
+    },
+    {
+      "date": "2026-01-11",
+      "number": 16,
+      "name": "What’s in the Box?",
+      "nameHtml": "What’s in the Box?",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1460308109846380738",
+        "Discord.campaign-summaries.1464407378903433370"
+      ]
+    },
+    {
+      "date": "2026-01-25",
+      "number": 17,
+      "name": "Death to Nana Foame!",
+      "nameHtml": "Death to Nana Foame!",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1466596571545342105",
+        "Discord.campaign-summaries.1473488572244824167"
+      ]
+    },
+    {
+      "date": "2026-02-01",
+      "number": 18,
+      "name": "Some Endings, More Beginnings; Some Answers, More Questions",
+      "nameHtml": "Some Endings, More Beginnings; Some Answers, More Questions",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1470437033452241031",
+        "Discord.campaign-summaries.1472711253230354463",
+        "Discord.campaign-summaries.1473488572244824167"
+      ]
+    },
+    {
+      "date": "2026-02-16",
+      "number": 19,
+      "name": "The Vallakian Knot",
+      "nameHtml": "The Vallakian Knot",
+      "subtitle": "“Am I trouble?” “No…” “…Yes.”",
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1473488572244824167",
+        "Discord.campaign-summaries.1482828456575369216"
+      ]
+    },
+    {
+      "date": "2026-02-22",
+      "number": 20,
+      "name": "Dueling Parties",
+      "nameHtml": "Dueling Parties",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1478601134418563172",
+        "Discord.campaign-summaries.1480744387569782914",
+        "Discord.campaign-summaries.1482828456575369216"
+      ]
+    },
+    {
+      "date": "2026-03-08",
+      "number": 21,
+      "name": "Unexpected Visitors",
+      "nameHtml": "Unexpected Visitors",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1480744387569782914",
+        "Discord.campaign-summaries.1482828456575369216",
+        "Discord.campaign-summaries.1487272848400580694"
+      ]
+    },
+    {
+      "date": "2026-03-15",
+      "number": 22,
+      "name": "Who says Lirnë is the Only One Who Can Fly?",
+      "nameHtml": "Who says Lirnë is the Only One Who Can Fly?",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1485139167582355527",
+        "Discord.campaign-summaries.1486532874789195776",
+        "Discord.campaign-summaries.1487272848400580694"
+      ]
+    },
+    {
+      "date": "2026-03-22",
+      "number": 23,
+      "name": "“Gotta Give to the Drink to Get A Drink, Dearie”",
+      "nameHtml": "“Gotta Give to the Drink to Get A Drink, Dearie”",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1485730474071560363",
+        "Discord.campaign-summaries.1486532874789195776",
+        "Discord.campaign-summaries.1487272848400580694"
+      ]
+    },
+    {
+      "date": "2026-03-24",
+      "number": 24,
+      "name": "A Different Camp of Vistani",
+      "nameHtml": "A Different Camp of Vistani",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1486532874789195776",
+        "Discord.campaign-summaries.1487272848400580694",
+        "Discord.campaign-summaries.1490572978293838015"
+      ]
+    },
+    {
+      "date": "2026-04-06",
+      "number": 25,
+      "name": "The Entertaining Man with the Monkey, I Presume?",
+      "nameHtml": "The Entertaining Man with the Monkey, I Presume?",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1492755651053752391",
+        "Discord.campaign-summaries.1492938179781722273",
+        "Discord.campaign-summaries.1494093481097040057"
+      ]
+    },
+    {
+      "date": "2026-04-07",
+      "number": 26,
+      "name": "Picking A Side is Never Simple",
+      "nameHtml": "Picking A Side is Never Simple",
+      "subtitle": null,
+      "note": "bonus session",
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1492938179781722273",
+        "Discord.campaign-summaries.1494093481097040057"
+      ]
+    },
+    {
+      "date": "2026-04-13",
+      "number": 27,
+      "name": "Safe House",
+      "nameHtml": "Safe House",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1494093481097040057",
+        "Discord.campaign-summaries.1504370276765274132"
+      ]
+    },
+    {
+      "date": "2026-05-04",
+      "number": 28,
+      "name": "Unclear Understandings",
+      "nameHtml": "Unclear Understandings",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1504370276765274132"
+      ]
+    },
+    {
+      "date": "2026-05-11",
+      "number": 29,
+      "name": "A Much Deserved Rest… A Much Needed Rest",
+      "nameHtml": "A Much Deserved Rest… A Much Needed Rest",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1503912102165745827",
+        "Discord.campaign-summaries.1504370276765274132"
+      ]
+    },
+    {
+      "date": "2026-05-17",
+      "number": 30,
+      "name": "The Festival of the Blazing Sun",
+      "nameHtml": "The Festival of the Blazing Sun",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1505797230345453692",
+        "Discord.campaign-summaries.1507799212387991612"
+      ]
+    },
+    {
+      "date": "2026-05-18",
+      "number": 31,
+      "name": "Scions, Tigers, and Faires, Oh My!",
+      "nameHtml": "Scions, Tigers, and Faires, Oh My!",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1507799212387991612",
+        "Discord.campaign-summaries.1510374582761291857",
+        "Discord.campaign-summaries.1513257763512254504"
+      ]
+    },
+    {
+      "date": "2026-06-01",
+      "number": 32,
+      "name": "The Tragedy of Lydia Petrovna Vallakovich",
+      "nameHtml": "The Tragedy of Lydia Petrovna Vallakovich",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1513039859542134875",
+        "Discord.campaign-summaries.1513257763512254504",
+        "Discord.campaign-summaries.1513725801902772334"
+      ]
+    },
+    {
+      "date": "2026-06-07",
+      "number": 33,
+      "name": "Life and Death Choices",
+      "nameHtml": "Life and Death Choices",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1513725801902772334",
+        "Discord.campaign-summaries.1513764571494486156",
+        "Discord.campaign-summaries.1520815078759469309"
+      ]
+    },
+    {
+      "date": "2026-06-09",
+      "number": 34,
+      "name": "The Feast of Saint Andral",
+      "nameHtml": "The Feast of Saint Andral",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1514124279263006750",
+        "Discord.campaign-summaries.1514286036652527827",
+        "Discord.campaign-summaries.1520815078759469309"
+      ]
+    },
+    {
+      "date": "2026-06-23",
+      "number": 35,
+      "name": "No Rest for the Weary, But is There Rest for the Dead?",
+      "nameHtml": "No Rest for the Weary, But is There Rest for the Dead?",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1520815078759469309",
+        "Discord.campaign-summaries.1520853954294976764",
+        "Discord.campaign-summaries.1531685254442651798"
+      ]
+    },
+    {
+      "date": "2026-06-28",
+      "number": 36,
+      "name": "A Tincture, Some Lavender, A Poison, Some Diamonds",
+      "nameHtml": "A Tincture, Some Lavender, A Poison, Some Diamonds",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1523555319027073115"
+      ]
+    },
+    {
+      "date": "2026-06-30",
+      "number": 37,
+      "name": "The Kartova Fiefs",
+      "nameHtml": "The Kartova Fiefs",
+      "subtitle": "Fucking Teodor",
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1523555319027073115"
+      ]
+    },
+    {
+      "date": "2026-07-06",
+      "number": 38,
+      "name": "The Kartova Legacy",
+      "nameHtml": "The Kartova Legacy",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1535443526291300473"
+      ]
+    },
+    {
+      "date": "2026-07-14",
+      "number": 39,
+      "name": "A Muriel for a Muriel",
+      "nameHtml": "A Muriel for a Muriel",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1531685254442651798",
+        "Discord.campaign-summaries.1535443526291300473"
+      ]
+    },
+    {
+      "date": "2026-07-27",
+      "number": 40,
+      "name": "The Last of the Ravenkin",
+      "nameHtml": "The Last of the Ravenkin",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1531685254442651798",
+        "Discord.campaign-summaries.1535443526291300473"
+      ]
+    },
+    {
+      "date": "2026-08-09",
+      "number": 41,
+      "name": "Watched Over",
+      "nameHtml": "Watched Over",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1536533115961614376",
+        "Discord.campaign-summaries.1539350672443449344"
+      ]
+    },
+    {
+      "date": "2026-08-16",
+      "number": 42,
+      "name": "Sympathy for the Devil",
+      "nameHtml": "Sympathy for the Devil",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1539350672443449344",
+        "Discord.campaign-summaries.1539861699463614515",
+        "Discord.campaign-summaries.1541200659011862709"
+      ]
+    },
+    {
+      "date": "2026-08-23",
+      "number": 43,
+      "name": "Scared y Cat",
+      "nameHtml": "Scared y Cat",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1543670862404649263"
+      ]
+    },
+    {
+      "date": "2026-08-25",
+      "number": 44,
+      "name": "Fall into Disrepair",
+      "nameHtml": "Fall into Disrepair",
+      "subtitle": "Sometimes it’s as Simple as Saying “Up”",
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1543670862404649263"
+      ]
+    },
+    {
+      "date": "2026-08-30",
+      "number": 45,
+      "name": "Tower Brawl",
+      "nameHtml": "Tower Brawl",
+      "subtitle": "Just two hot guys, wrestlin’ in some lightnin’",
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1544538205666152540",
+        "Discord.campaign-summaries.1545242764734636152"
+      ]
+    },
+    {
+      "date": "2026-09-06",
+      "number": 46,
+      "name": "The Crucible of Rudolph van Richten",
+      "nameHtml": "The Crucible of Rudolph van Richten",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1548141478360907807",
+        "Discord.campaign-summaries.1549585715602399233",
+        "Discord.campaign-summaries.1561514432503222437"
+      ]
+    },
+    {
+      "date": "2026-09-13",
+      "number": 47,
+      "name": "Tower Rumble",
+      "nameHtml": "Tower Rumble",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1549585715602399233",
+        "Discord.campaign-summaries.1550205423137591348",
+        "Discord.campaign-summaries.1561514432503222437"
+      ]
+    },
+    {
+      "date": "2026-09-27",
+      "number": 48,
+      "name": "“What is a Secret the Others Do Not Know?”",
+      "nameHtml": "“What is a Secret the Others Do Not Know?”",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1556503421907902505",
+        "Discord.campaign-summaries.1557861496418209913",
+        "Discord.campaign-summaries.1561514432503222437"
+      ]
+    },
+    {
+      "date": "2026-10-11",
+      "number": 49,
+      "name": "Lunatics Locked Up Their Their Own Good",
+      "nameHtml": "Lunatics Locked Up Their Their Own Good",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1561028518505091093",
+        "Discord.campaign-summaries.1561514432503222437",
+        "Discord.campaign-summaries.1564400370028122243"
+      ]
+    },
+    {
+      "date": "2026-10-18",
+      "number": 50,
+      "name": "At Last, Salvation at the Abbey",
+      "nameHtml": "At Last, Salvation at the Abbey",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1561951705141219389",
+        "Discord.campaign-summaries.1563617323888414832",
+        "Discord.campaign-summaries.1564400370028122243",
+        "Discord.campaign-summaries.1579281558601474111"
+      ]
+    },
+    {
+      "date": "2026-10-25",
+      "number": 51,
+      "name": "On Curses",
+      "nameHtml": "On Curses",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1564400370028122243",
+        "Discord.campaign-summaries.1565516647127588895",
+        "Discord.campaign-summaries.1579281558601474111"
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "number": 52,
+      "name": "The Sunsword",
+      "nameHtml": "The Sunsword",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1565516647127588895",
+        "Discord.campaign-summaries.1579281558601474111"
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "number": 53,
+      "name": "Kellen Preferiti is Found!",
+      "nameHtml": "Kellen Preferiti is Found!",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1567325740154888294",
+        "Discord.campaign-summaries.1569911574012100661",
+        "Discord.campaign-summaries.1579281558601474111"
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "number": 54,
+      "name": "Flight from the Werewolf Den",
+      "nameHtml": "Flight from the Werewolf Den",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1570825329008840866"
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "number": 55,
+      "name": "Fight into the Werewolf Den",
+      "nameHtml": "Fight into the Werewolf Den",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1574300405528133704",
+        "Discord.campaign-summaries.1578119147823304807"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "number": 56,
+      "name": "Mother Night's Mexican Standoff",
+      "nameHtml": "Mother Night's Mexican Standoff",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1578119147823304807",
+        "Discord.campaign-summaries.1578659886303023145"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "number": 57,
+      "name": "Origins",
+      "nameHtml": "Origins",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1578119147823304807",
+        "Discord.campaign-summaries.1578659886303023145"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "number": 58,
+      "name": "Reconnaissance, Reunion, Rest, and Rudolph",
+      "nameHtml": "Reconnaissance, Reunion, Rest, and Rudolph",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": []
+    },
+    {
+      "date": "2026-12-08",
+      "number": 59,
+      "name": null,
+      "nameHtml": null,
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": []
+    }
+  ],
+  "unreadable": []
+}
