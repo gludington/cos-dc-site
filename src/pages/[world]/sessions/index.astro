@@ -1,0 +1,112 @@
+---
+// Every session of the campaign, newest first: date, name, and the accounts of it. Cancelled
+// dates never show. Data: src/lib/sessions.ts. The layout and helpers come
+// from @world2web/site through these relative imports.
+import type { CollectionEntry } from "astro:content";
+import Layout from "../../../layouts/Layout.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import { getSiteConfig } from "../../../lib/config";
+import { getPublishedPosts } from "../../../lib/posts";
+import { postRoute } from "../../../lib/routes";
+import { compareAuthors, playedSessions, sessionDate, sessionLabel, sessionRoute, worldsWithSessions } from "../../../lib/sessions";
+
+export function getStaticPaths() {
+  return worldsWithSessions().map((world) => ({ params: { world } }));
+}
+
+const { world } = Astro.params as { world: string };
+const siteName = getSiteConfig().siteName;
+const posts = new Map<string, CollectionEntry<"posts">>(
+  (await getPublishedPosts()).filter((p) => p.data.world === world).map((p) => [p.data.foundryUuid, p]),
+);
+const sessions = [...playedSessions(world)].reverse();
+
+/** A session's posts grouped by author, authors alphabetically, each one's posts oldest first. */
+function byAuthor(uuids: string[]): [string, CollectionEntry<"posts">[]][] {
+  const groups = new Map<string, CollectionEntry<"posts">[]>();
+  for (const post of uuids.map((uuid) => posts.get(uuid)).filter((p): p is CollectionEntry<"posts"> => !!p))
+    groups.set(post.data.author.name, [...(groups.get(post.data.author.name) ?? []), post]);
+  return [...groups].sort(([a], [b]) => compareAuthors(a, b));
+}
+---
+
+<Layout title={`Sessions · ${siteName}`}>
+  <Breadcrumbs siteName={siteName} crumbs={[]} currentLabel="Sessions" />
+  <h1>Sessions <span class="header-count">({sessions.length})</span></h1>
+
+  <ol class="session-list">
+    {sessions.map((s) => (
+        <li class="session">
+          <span class="session-date">{sessionDate(s.date)}</span>
+          <div class="session-body">
+            <a class="session-title" href={sessionRoute(world, s.number)}>
+              {sessionLabel({ number: s.number })}{s.nameHtml && <> – <Fragment set:html={s.nameHtml} /></>}
+            </a>
+            {s.subtitle && <div class="session-subtitle">{s.subtitle}</div>}
+            <div class="meta session-accounts">
+              {s.posts.length === 0 ? (
+                <span>No accounts yet</span>
+              ) : (
+                byAuthor(s.posts).map(([author, authorPosts], i, all) => (
+                  <>
+                    <a href={postRoute(authorPosts[0].data)}>{author}</a>
+                    {authorPosts.length > 1 && (
+                      <> ({authorPosts.map((p, n) => (
+                        <>{n > 0 && ", "}<a href={postRoute(p.data)}>{n + 1}</a></>
+                      ))})</>
+                    )}
+                    {i < all.length - 1 && ", "}
+                  </>
+                ))
+              )}
+            </div>
+          </div>
+        </li>
+    ))}
+  </ol>
+</Layout>
+
+<style>
+  .session-list {
+    list-style: none;
+    margin: 2rem 0 0;
+    padding: 0;
+  }
+  .session {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    gap: 0.25rem 1.5rem;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .session-date {
+    font-family: var(--color-font-body);
+    color: var(--color-text-muted);
+    padding-top: 0.15rem;
+  }
+  .session-title {
+    font-family: var(--color-font-heading);
+    color: var(--color-accent);
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    text-decoration: none;
+  }
+  a.session-title:hover {
+    color: var(--color-text-main);
+    text-decoration: underline;
+  }
+  /* .meta is a flex row; this is a sentence of links that wraps like text. */
+  .session-accounts {
+    display: block;
+  }
+  .session-subtitle {
+    font-family: var(--color-font-body);
+    color: var(--color-text-main);
+    font-style: italic;
+  }
+  @media (max-width: 640px) {
+    .session {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

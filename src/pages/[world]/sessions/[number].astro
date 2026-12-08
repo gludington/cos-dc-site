@@ -1,0 +1,118 @@
+---
+// One session: its name, date and subtitle, every account of it, and the sessions either side.
+// Data: src/lib/sessions.ts. The layout and helpers come from @world2web/site through these
+// relative imports.
+import type { CollectionEntry } from "astro:content";
+import Layout from "../../../layouts/Layout.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import ContentPanel from "../../../components/ContentPanel.astro";
+import { getSiteConfig } from "../../../lib/config";
+import { getPublishedPosts } from "../../../lib/posts";
+import { authorRoute, formatDate, postRoute } from "../../../lib/routes";
+import {
+  compareAuthors,
+  playedSessions,
+  sessionDate,
+  sessionLabel,
+  sessionRoute,
+  sessionsRoute,
+  worldsWithSessions,
+  type PlayedSession,
+} from "../../../lib/sessions";
+
+export function getStaticPaths() {
+  return worldsWithSessions().flatMap((world) => {
+    const sessions = playedSessions(world);
+    return sessions.map((session, i) => ({
+      params: { world, number: String(session.number) },
+      props: { session, prev: sessions[i - 1] ?? null, next: sessions[i + 1] ?? null },
+    }));
+  });
+}
+
+interface Props {
+  session: PlayedSession;
+  prev: PlayedSession | null;
+  next: PlayedSession | null;
+}
+
+const { world } = Astro.params as { world: string };
+const { session, prev, next } = Astro.props;
+const siteName = getSiteConfig().siteName;
+const posts = new Map<string, CollectionEntry<"posts">>(
+  (await getPublishedPosts()).filter((p) => p.data.world === world).map((p) => [p.data.foundryUuid, p]),
+);
+const items = session.posts
+  .map((uuid) => posts.get(uuid))
+  .filter((p): p is CollectionEntry<"posts"> => !!p)
+  .map((post) => ({
+    title: post.data.title,
+    href: postRoute(post.data),
+    authorName: post.data.author.name,
+    authorHref: authorRoute(post.data),
+    authorImage: post.data.author.image ?? undefined,
+    subLabels: [post.data.journalTitle],
+    dateLabel: formatDate(post.data.publishedAt),
+    frontImage: post.data.frontImage,
+  }))
+  // Authors alphabetically; one author's accounts stay oldest first (the sort is stable).
+  .sort((a, b) => compareAuthors(a.authorName, b.authorName));
+const heading = sessionLabel(session);
+// Built before the game: the site rebuilds on each publish, so this turns to "Played" soon after.
+const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" });
+const when = session.date > today ? "Scheduled for" : "Played";
+const navLabel = (s: PlayedSession) => `${sessionLabel(s)}${s.name ? ` – ${s.name}` : ""}`;
+---
+
+<Layout title={`${heading}${session.name ? ` – ${session.name}` : ""} · ${siteName}`}>
+  <Breadcrumbs siteName={siteName} crumbs={[{ label: "Sessions", href: sessionsRoute(world) }]} currentLabel={heading} />
+
+  <h1>{heading}{session.nameHtml && <> – <Fragment set:html={session.nameHtml} /></>}</h1>
+  <p class="meta">
+    {when} {sessionDate(session.date)}{session.note && <> · {session.note}</>}
+  </p>
+  {session.subtitle && <p class="session-subtitle">{session.subtitle}</p>}
+
+  {items.length > 0 ? (
+    <ContentPanel title="Accounts" items={items} />
+  ) : (
+    <p class="meta">No accounts of this session yet.</p>
+  )}
+
+  <nav class="session-nav" aria-label="Session navigation">
+    {prev ? (
+      <a href={sessionRoute(world, prev.number)} class="session-nav-link">&larr; {navLabel(prev)}</a>
+    ) : <span />}
+    {next ? (
+      <a href={sessionRoute(world, next.number)} class="session-nav-link next">{navLabel(next)} &rarr;</a>
+    ) : <span />}
+  </nav>
+</Layout>
+
+<style>
+  .session-subtitle {
+    font-family: var(--color-font-body);
+    font-style: italic;
+    color: var(--color-text-main);
+  }
+  .session-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--color-border);
+  }
+  .session-nav-link {
+    font-family: var(--color-font-body);
+    color: var(--color-accent);
+    text-decoration: none;
+  }
+  .session-nav-link:hover {
+    color: var(--color-text-main);
+    text-decoration: underline;
+  }
+  .session-nav-link.next {
+    text-align: right;
+  }
+</style>

@@ -1,0 +1,42 @@
+---
+// World2Web override (see @world2web/site's README, "Add to the site without taking it over"):
+// under a post's title, the sessions it covers, each linking to that session's page. Names come
+// from the session list at build time, so a session being named doesn't change the post.
+import type { CollectionEntry } from "astro:content";
+import { sessionLabel, sessionRoute, sessionsForPost } from "../lib/sessions";
+
+interface Props {
+  post: CollectionEntry<"posts">;
+}
+
+const { post } = Astro.props;
+const sessions = sessionsForPost(post.data.world, post.data.foundryUuid);
+---
+
+{sessions.length > 0 && (
+  <div class="meta session-line">
+    <span class="session-label">{sessions.length === 1 ? "Session:" : "Sessions:"}</span>
+    {sessions.map((s, i) => (
+      <>
+        <a href={sessionRoute(post.data.world, s.number)}>
+          {sessionLabel(s)}{s.nameHtml && <> – <Fragment set:html={s.nameHtml} /></>}
+        </a>{i < sessions.length - 1 && ", "}
+      </>
+    ))}
+  </div>
+)}
+
+<style>
+  /* .meta is a flex row; this is a sentence of links that wraps like text. */
+  .session-line {
+    display: block;
+    margin-top: 0.35rem;
+    line-height: 1.6;
+  }
+  .session-label {
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-right: 0.35rem;
+  }
+</style>
