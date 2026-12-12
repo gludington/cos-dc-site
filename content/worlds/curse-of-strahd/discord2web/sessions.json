@@ -794,18 +794,64 @@
       "subtitle": null,
       "note": null,
       "cancelled": false,
-      "posts": []
+      "posts": [
+        "Discord.campaign-summaries.1581179974323273779"
+      ]
     },
     {
       "date": "2026-12-08",
       "number": 59,
+      "name": "The Fellowship is Broken",
+      "nameHtml": "The Fellowship is Broken",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1581179974323273779"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "number": 60,
+      "name": "Team Urwin",
+      "nameHtml": "Team Urwin",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": []
+    },
+    {
+      "date": "2026-12-15",
+      "number": 61,
+      "name": "Tag-Team",
+      "nameHtml": "Tag-Team",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": []
+    },
+    {
+      "date": "2026-12-27",
+      "number": 63,
       "name": null,
       "nameHtml": null,
       "subtitle": null,
       "note": null,
       "cancelled": false,
       "posts": []
+    },
+    {
+      "date": "2026-12-29",
+      "number": 64,
+      "name": null,
+      "nameHtml": null,
+      "subtitle": null,
+      "note": "TBD",
+      "cancelled": false,
+      "posts": []
     }
   ],
-  "unreadable": []
+  "unreadable": [
+    "- December XX: *Session 62 - Team Vallaki*"
+  ]
 }
