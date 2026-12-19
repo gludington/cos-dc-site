@@ -818,7 +818,9 @@
       "subtitle": null,
       "note": null,
       "cancelled": false,
-      "posts": []
+      "posts": [
+        "Discord.campaign-summaries.1583718475761717329"
+      ]
     },
     {
       "date": "2026-12-15",
@@ -828,11 +830,25 @@
       "subtitle": null,
       "note": null,
       "cancelled": false,
-      "posts": []
+      "posts": [
+        "Discord.campaign-summaries.1583718475761717329"
+      ]
     },
     {
-      "date": "2026-12-27",
-      "number": 63,
+      "date": "2026-12-17",
+      "number": 62,
+      "name": "Team Vallaki",
+      "nameHtml": "Team Vallaki",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": [
+        "Discord.campaign-summaries.1583718475761717329"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "number": 64,
       "name": null,
       "nameHtml": null,
       "subtitle": null,
@@ -841,17 +857,17 @@
       "posts": []
     },
     {
-      "date": "2026-12-29",
-      "number": 64,
+      "date": "2027-01-10",
+      "number": 65,
       "name": null,
       "nameHtml": null,
       "subtitle": null,
-      "note": "TBD",
+      "note": null,
       "cancelled": false,
       "posts": []
     }
   ],
   "unreadable": [
-    "- December XX: *Session 62 - Team Vallaki*"
+    "- December 28 or 30?: *Session 63*"
   ]
 }
