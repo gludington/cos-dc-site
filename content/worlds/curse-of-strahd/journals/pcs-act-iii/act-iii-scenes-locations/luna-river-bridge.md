@@ -27,4 +27,4 @@
 }
 ---
 
-<img src="/assets/e8699c96daf3360597c6995b2c441893c0c38bab417dbef89fc27e20a7bc4d6e.jpg">
+<img src="/assets/e8699c96daf3360597c6995b2c441893c0c38bab417dbef89fc27e20a7bc4d6e.jpg" />
