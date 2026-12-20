@@ -818,7 +818,9 @@
       "subtitle": null,
       "note": null,
       "cancelled": false,
-      "posts": []
+      "posts": [
+        "Discord.campaign-summaries.1584056634597048352"
+      ]
     },
     {
       "date": "2026-12-15",
@@ -841,7 +843,8 @@
       "note": null,
       "cancelled": false,
       "posts": [
-        "Discord.campaign-summaries.1583718475761717329"
+        "Discord.campaign-summaries.1583718475761717329",
+        "Discord.campaign-summaries.1584056634597048352"
       ]
     },
     {
