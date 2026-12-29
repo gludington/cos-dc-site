@@ -832,7 +832,8 @@
       "cancelled": false,
       "posts": [
         "Discord.campaign-summaries.1583915786584596673",
-        "Discord.campaign-summaries.1584056634597048352"
+        "Discord.campaign-summaries.1584056634597048352",
+        "Discord.campaign-summaries.1587124928308584560"
       ]
     },
     {
@@ -844,8 +845,19 @@
       "note": null,
       "cancelled": false,
       "posts": [
-        "Discord.campaign-summaries.1583718475761717329"
+        "Discord.campaign-summaries.1583718475761717329",
+        "Discord.campaign-summaries.1587182241036111903"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "number": 63,
+      "name": "“Vasha” is the Diminutive for “Vasilka”…",
+      "nameHtml": "“Vasha” is the Diminutive for “Vasilka”…",
+      "subtitle": null,
+      "note": null,
+      "cancelled": false,
+      "posts": []
     },
     {
       "date": "2027-01-03",
@@ -868,7 +880,5 @@
       "posts": []
     }
   ],
-  "unreadable": [
-    "- December 28 or 30?: *Session 63*"
-  ]
+  "unreadable": []
 }
